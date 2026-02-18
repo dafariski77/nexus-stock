@@ -1,0 +1,12 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Emerald background square with rounded corners -->
+  <rect width="32" height="32" rx="7" fill="#059669"/>
+  <!-- "N" path, matching the logo component's path scaled to 32x32 -->
+  <path
+    d="M5 27V5L11 5L19 19L27 5V27"
+    stroke="white"
+    stroke-width="3.5"
+    stroke-linecap="butt"
+    stroke-linejoin="miter"
+  />
+</svg>
