@@ -1,0 +1,21 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#FFFBEB"/>
+  
+  <!-- Alert Box -->
+  <rect x="30" y="50" width="140" height="100" rx="8" fill="#FFFFFF" stroke="#FCD34D" stroke-width="2"/>
+  
+  <!-- Header -->
+  <rect x="30" y="50" width="140" height="30" rx="8" fill="#FEF3C7"/>
+  <circle cx="45" cy="65" r="4" fill="#F59E0B"/>
+  <text x="60" y="70" font-family="sans-serif" font-size="10" font-weight="bold" fill="#B45309">Stock Alert</text>
+  
+  <!-- Content -->
+  <rect x="45" y="95" width="80" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="45" y="115" width="60" height="8" rx="4" fill="#E2E8F0"/>
+  
+  <!-- Warning Icon -->
+  <g transform="translate(130, 90)">
+    <path d="M15 5 L28 28 H2 Z" fill="#EF4444"/>
+    <text x="13" y="24" font-family="sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">!</text>
+  </g>
+</svg>
